@@ -1,20 +1,20 @@
 # Paperly 文献阅读器
 
-## 最新版本：V4 / Paperly 1.1.4
+## 最新版本：V5 / Paperly 1.1.5
 
 ### 本次更新
 
-- 左侧边栏新增独立的“Prompt 设置”页面。
-- AI 助手 Prompt 和实验复现指导 Prompt 均可查看、编辑、保存和恢复默认。
-- 两类 Prompt 分开存储，互不影响。
-- 支持使用当前模型 AI 优化 Prompt，保存后生效。
-- 支持 `{title}` 当前文献标题占位符。
-- 保存复现 Prompt 时自动检查必要的七个 JSON 输出字段。
+- 新增整套界面跨设备自适应缩放。
+- 支持常见笔记本、1080p、2K 和 `2160 × 1440` 等分辨率。
+- 兼容 Windows 100%、125%、150% 和 200% 等显示缩放比例。
+- 调整窗口、最大化、切换显示器或系统 DPI 变化时自动重新计算界面比例。
+- 优化顶部操作区、阅读工具栏和右侧标签栏，减少文字换行、按钮挤压和布局错位。
 
 ### Windows 安装包
 
 | 产品版本 | 内部版本 | 安装包 |
 | --- | --- | --- |
+| V5 | 1.1.5 | [下载 Paperly Setup 1.1.5.exe](dist/Paperly%20Setup%201.1.5.exe) |
 | V4 | 1.1.4 | [下载 Paperly Setup 1.1.4.exe](dist/Paperly%20Setup%201.1.4.exe) |
 | V3 | 1.1.3 | [下载 Paperly Setup 1.1.3.exe](dist/Paperly%20Setup%201.1.3.exe) |
 | V2 | 1.1.2 | [下载 Paperly Setup 1.1.2.exe](dist/Paperly%20Setup%201.1.2.exe) |
