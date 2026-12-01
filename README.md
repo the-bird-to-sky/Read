@@ -17,7 +17,7 @@
 
 | 产品版本 | 内部版本 | 安装包 |
 | --- | --- | --- |
-| V7 | 2.0.1 | [下载 Paperly Setup 2.0.1.exe](https://github.com/the-bird-to-sky/Read/releases/download/V2.0.1/Paperly%20Setup%202.0.1.exe) |
+| V7 | 2.0.1 | [下载 Paperly Setup 2.0.1.exe](https://github.com/the-bird-to-sky/Read/releases/download/V2.0.1/Paperly.Setup.2.0.1.exe) |
 | V6 | 1.1.6 | [下载 Paperly Setup 1.1.6.exe](dist/Paperly%20Setup%201.1.6.exe) |
 | V5 | 1.1.5 | [下载 Paperly Setup 1.1.5.exe](dist/Paperly%20Setup%201.1.5.exe) |
 | V4 | 1.1.4 | [下载 Paperly Setup 1.1.4.exe](dist/Paperly%20Setup%201.1.4.exe) |
