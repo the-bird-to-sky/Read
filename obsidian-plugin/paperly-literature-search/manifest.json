@@ -1,0 +1,9 @@
+{
+  "id": "paperly-literature-search",
+  "name": "Paperly 文献节点查询",
+  "version": "1.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "在 Obsidian 内按关键词、年份、文献名称、第一作者单位和期刊或会议查询 Paperly 文献节点。",
+  "author": "Paperly",
+  "isDesktopOnly": false
+}
